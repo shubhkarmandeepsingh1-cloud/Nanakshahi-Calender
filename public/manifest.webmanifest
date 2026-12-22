@@ -1,0 +1,18 @@
+{
+  "name": "Nanakshahi Calendar • ਨਾਨਕਸ਼ਾਹੀ ਕੈਲੰਡਰ",
+  "short_name": "Nanakshahi",
+  "description": "Mobile-first offline bilingual Nanakshahi Calendar (SGPC & Mool 2003) for Samvat 558-559.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b1926",
+  "theme_color": "#0f3d56",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

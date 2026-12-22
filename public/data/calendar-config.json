@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "1.0.0",
+  "months": [
+    { "index": 1, "id": "chet", "pa": "ਚੇਤ", "en": "Chet", "paSeason": "ਬਸੰਤ", "enSeason": "Spring" },
+    { "index": 2, "id": "vaisakh", "pa": "ਵੈਸਾਖ", "en": "Vaisakh", "paSeason": "ਬਸੰਤ", "enSeason": "Spring" },
+    { "index": 3, "id": "jeth", "pa": "ਜੇਠ", "en": "Jeth", "paSeason": "ਗਰੀਖਮ", "enSeason": "Summer" },
+    { "index": 4, "id": "harh", "pa": "ਹਾੜ", "en": "Harh", "paSeason": "ਗਰੀਖਮ", "enSeason": "Summer" },
+    { "index": 5, "id": "sawan", "pa": "ਸਾਵਣ", "en": "Sawan", "paSeason": "ਬਰਸਾਤ", "enSeason": "Monsoon" },
+    { "index": 6, "id": "bhadon", "pa": "ਭਾਦੋਂ", "en": "Bhadon", "paSeason": "ਬਰਸਾਤ", "enSeason": "Monsoon" },
+    { "index": 7, "id": "assu", "pa": "ਅੱਸੂ", "en": "Assu", "paSeason": "ਸਰਦ", "enSeason": "Autumn" },
+    { "index": 8, "id": "katak", "pa": "ਕੱਤਕ", "en": "Katak", "paSeason": "ਸਰਦ", "enSeason": "Autumn" },
+    { "index": 9, "id": "maghar", "pa": "ਮੱਘਰ", "en": "Maghar", "paSeason": "ਸਿਸੀਅਰ", "enSeason": "Late Autumn" },
+    { "index": 10, "id": "poh", "pa": "ਪੋਹ", "en": "Poh", "paSeason": "ਸਿਸੀਅਰ", "enSeason": "Winter" },
+    { "index": 11, "id": "magh", "pa": "ਮਾਘ", "en": "Magh", "paSeason": "ਹਿਮਕਰ", "enSeason": "Deep Winter" },
+    { "index": 12, "id": "phagun", "pa": "ਫੱਗਣ", "en": "Phagun", "paSeason": "ਹਿਮਕਰ", "enSeason": "Late Winter" }
+  ],
+  "versions": {
+    "sgpc": {
+      "id": "sgpc",
+      "name": {
+        "pa": "ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ (SGPC) ਕੈਲੰਡਰ",
+        "en": "SGPC Nanakshahi Calendar (Current)"
+      },
+      "shortLabel": {
+        "pa": "SGPC ਮੌਜੂਦਾ",
+        "en": "SGPC"
+      },
+      "description": {
+        "pa": "ਸ਼੍ਰੋਮਣੀ ਗੁਰਦੁਆਰਾ ਪ੍ਰਬੰਧਕ ਕਮੇਟੀ ਵੱਲੋਂ ਜਾਰੀ ਮੌਜੂਦਾ ਪ੍ਰਚਲਿਤ ਕੈਲੰਡਰ। ਸੰਗਰਾਂਦਾਂ ਸੂਰਜੀ ਸੰਕਰਾਂਤੀ ਅਨੁਸਾਰ ਅਤੇ ਕਈ ਗੁਰਪੁਰਬ ਚੰਦਰਮਾ ਦੀਆਂ ਤਿਥੀਆਂ ਅਨੁਸਾਰ ਮਨਾਏ ਜਾਂਦੇ ਹਨ।",
+        "en": "Current amended calendar published by SGPC. Month transitions (Sangrand) follow solar Sankranti (month lengths 29–32), while several Gurpurabs follow lunar tithis."
+      },
+      "years": {
+        "558": {
+          "samvat": 558,
+          "gregorianSpan": "2026–2027",
+          "startGregorian": "2026-03-14",
+          "endGregorian": "2027-03-14",
+          "totalDays": 366,
+          "verified": true,
+          "verificationNote": {
+            "pa": "SGPC ਦੇ ਅਧਿਕਾਰਤ ਨਾਨਕਸ਼ਾਹੀ ਕੈਲੰਡਰ ਸੰਮਤ 558 (Calender_2026-1.pdf) ਤੋਂ ਤਸਦੀਕਸ਼ੁਦਾ।",
+            "en": "Verified from official SGPC Nanakshahi Calendar Samvat 558 (Calender_2026-1.pdf on sgpc.net)."
+          },
+          "source": {
+            "name": "SGPC Official Nanakshahi Calendar Samvat 558",
+            "url": "https://sgpc.net/nanakshahi-calendar-3/"
+          },
+          "months": [
+            { "month": 1, "days": 31, "startGregorian": "2026-03-14", "endGregorian": "2026-04-13" },
+            { "month": 2, "days": 31, "startGregorian": "2026-04-14", "endGregorian": "2026-05-14" },
+            { "month": 3, "days": 31, "startGregorian": "2026-05-15", "endGregorian": "2026-06-14" },
+            { "month": 4, "days": 31, "startGregorian": "2026-06-15", "endGregorian": "2026-07-15" },
+            { "month": 5, "days": 32, "startGregorian": "2026-07-16", "endGregorian": "2026-08-16" },
+            { "month": 6, "days": 31, "startGregorian": "2026-08-17", "endGregorian": "2026-09-16" },
+            { "month": 7, "days": 30, "startGregorian": "2026-09-17", "endGregorian": "2026-10-16" },
+            { "month": 8, "days": 30, "startGregorian": "2026-10-17", "endGregorian": "2026-11-15" },
+            { "month": 9, "days": 30, "startGregorian": "2026-11-16", "endGregorian": "2026-12-15" },
+            { "month": 10, "days": 29, "startGregorian": "2026-12-16", "endGregorian": "2027-01-13" },
+            { "month": 11, "days": 30, "startGregorian": "2027-01-14", "endGregorian": "2027-02-12" },
+            { "month": 12, "days": 30, "startGregorian": "2027-02-13", "endGregorian": "2027-03-14" }
+          ]
+        },
+        "559": {
+          "samvat": 559,
+          "gregorianSpan": "2027–2028",
+          "startGregorian": "2027-03-15",
+          "endGregorian": "2028-03-13",
+          "totalDays": 365,
+          "verified": false,
+          "verificationNote": {
+            "pa": "SGPC ਵੱਲੋਂ ਅਧਿਕਾਰਤ ਸੰਮਤ 559 ਜੰਤਰੀ ਅਜੇ ਜਾਰੀ ਨਹੀਂ ਹੋਈ (ਪੈਂਡਿੰਗ)। ਸੰਗਰਾਂਦਾਂ punjabicalendar.in ਤੋਂ ਕਰਾਸ-ਚੈੱਕ ਕੀਤੀਆਂ ਹਨ।",
+            "en": "Official SGPC Samvat 559 Jantri is not yet published on sgpc.net (marked unverified). Month transitions are sourced from punjabicalendar.in and gursikhsatthmedia.org."
+          },
+          "source": {
+            "name": "PunjabiCalendar.in 2027–2028 Solar Sangrand Schedule (Pending Official SGPC 559)",
+            "url": "https://www.punjabicalendar.in/"
+          },
+          "months": [
+            { "month": 1, "days": 30, "startGregorian": "2027-03-15", "endGregorian": "2027-04-13" },
+            { "month": 2, "days": 31, "startGregorian": "2027-04-14", "endGregorian": "2027-05-14" },
+            { "month": 3, "days": 31, "startGregorian": "2027-05-15", "endGregorian": "2027-06-14" },
+            { "month": 4, "days": 31, "startGregorian": "2027-06-15", "endGregorian": "2027-07-15" },
+            { "month": 5, "days": 32, "startGregorian": "2027-07-16", "endGregorian": "2027-08-16" },
+            { "month": 6, "days": 31, "startGregorian": "2027-08-17", "endGregorian": "2027-09-16" },
+            { "month": 7, "days": 30, "startGregorian": "2027-09-17", "endGregorian": "2027-10-16" },
+            { "month": 8, "days": 30, "startGregorian": "2027-10-17", "endGregorian": "2027-11-15" },
+            { "month": 9, "days": 30, "startGregorian": "2027-11-16", "endGregorian": "2027-12-15" },
+            { "month": 10, "days": 30, "startGregorian": "2027-12-16", "endGregorian": "2028-01-14" },
+            { "month": 11, "days": 29, "startGregorian": "2028-01-15", "endGregorian": "2028-02-12" },
+            { "month": 12, "days": 30, "startGregorian": "2028-02-13", "endGregorian": "2028-03-13" }
+          ]
+        }
+      }
+    },
+    "mool_2003": {
+      "id": "mool_2003",
+      "name": {
+        "pa": "ਮੂਲ ਨਾਨਕਸ਼ਾਹੀ ਕੈਲੰਡਰ (2003)",
+        "en": "Mool Nanakshahi Calendar (2003)"
+      },
+      "shortLabel": {
+        "pa": "ਮੂਲ 2003",
+        "en": "Mool 2003"
+      },
+      "description": {
+        "pa": "2003 ਵਿੱਚ ਅਪਣਾਇਆ ਗਿਆ ਮੂਲ ਸੂਰਜੀ ਨਾਨਕਸ਼ਾਹੀ ਕੈਲੰਡਰ (ਪਹਿਲੇ 5 ਮਹੀਨੇ 31 ਦਿਨ, ਬਾਕੀ 7 ਮਹੀਨੇ 30 ਦਿਨ, ਲੀਪ ਸਾਲ ਵਿੱਚ ਫੱਗਣ 31 ਦਿਨਾਂ ਦਾ)।",
+        "en": "Original 2003 tropical-solar Nanakshahi Calendar: first 5 months have 31 days, remaining 7 have 30 days (Phagun becomes 31 days in Gregorian leap years like Feb 2028)."
+      },
+      "years": {
+        "558": {
+          "samvat": 558,
+          "gregorianSpan": "2026–2027",
+          "startGregorian": "2026-03-14",
+          "endGregorian": "2027-03-13",
+          "totalDays": 365,
+          "verified": true,
+          "verificationNote": {
+            "pa": "2003 ਮੂਲ ਨਾਨਕਸ਼ਾਹੀ ਢਾਂਚੇ ਅਤੇ moolnanakshahicalendar.com ICS ਫੀਡ ਅਨੁਸਾਰ ਤਸਦੀਕਸ਼ੁਦਾ।",
+            "en": "Verified from the published 2003 Mool Nanakshahi fixed solar rule & official ICS feed."
+          },
+          "source": {
+            "name": "Mool Nanakshahi Calendar (2003) Official ICS & Reference",
+            "url": "https://moolnanakshahicalendar.com/"
+          },
+          "months": [
+            { "month": 1, "days": 31, "startGregorian": "2026-03-14", "endGregorian": "2026-04-13" },
+            { "month": 2, "days": 31, "startGregorian": "2026-04-14", "endGregorian": "2026-05-14" },
+            { "month": 3, "days": 31, "startGregorian": "2026-05-15", "endGregorian": "2026-06-14" },
+            { "month": 4, "days": 31, "startGregorian": "2026-06-15", "endGregorian": "2026-07-15" },
+            { "month": 5, "days": 31, "startGregorian": "2026-07-16", "endGregorian": "2026-08-15" },
+            { "month": 6, "days": 30, "startGregorian": "2026-08-16", "endGregorian": "2026-09-14" },
+            { "month": 7, "days": 30, "startGregorian": "2026-09-15", "endGregorian": "2026-10-14" },
+            { "month": 8, "days": 30, "startGregorian": "2026-10-15", "endGregorian": "2026-11-13" },
+            { "month": 9, "days": 30, "startGregorian": "2026-11-14", "endGregorian": "2026-12-13" },
+            { "month": 10, "days": 30, "startGregorian": "2026-12-14", "endGregorian": "2027-01-12" },
+            { "month": 11, "days": 30, "startGregorian": "2027-01-13", "endGregorian": "2027-02-11" },
+            { "month": 12, "days": 30, "startGregorian": "2027-02-12", "endGregorian": "2027-03-13" }
+          ]
+        },
+        "559": {
+          "samvat": 559,
+          "gregorianSpan": "2027–2028",
+          "startGregorian": "2027-03-14",
+          "endGregorian": "2028-03-13",
+          "totalDays": 366,
+          "verified": true,
+          "verificationNote": {
+            "pa": "2003 ਮੂਲ ਨਾਨਕਸ਼ਾਹੀ ਢਾਂਚੇ (2028 ਲੀਪ ਸਾਲ ਸਮੇਤ 31 ਦਿਨਾਂ ਦਾ ਫੱਗਣ) ਅਨੁਸਾਰ ਤਸਦੀਕਸ਼ੁਦਾ।",
+            "en": "Verified fixed 2003 Mool Nanakshahi solar dates (31-day Phagun covering Feb 29, 2028 leap day)."
+          },
+          "source": {
+            "name": "Mool Nanakshahi Calendar (2003) Official ICS & Reference",
+            "url": "https://moolnanakshahicalendar.com/"
+          },
+          "months": [
+            { "month": 1, "days": 31, "startGregorian": "2027-03-14", "endGregorian": "2027-04-13" },
+            { "month": 2, "days": 31, "startGregorian": "2027-04-14", "endGregorian": "2027-05-14" },
+            { "month": 3, "days": 31, "startGregorian": "2027-05-15", "endGregorian": "2027-06-14" },
+            { "month": 4, "days": 31, "startGregorian": "2027-06-15", "endGregorian": "2027-07-15" },
+            { "month": 5, "days": 31, "startGregorian": "2027-07-16", "endGregorian": "2027-08-15" },
+            { "month": 6, "days": 30, "startGregorian": "2027-08-16", "endGregorian": "2027-09-14" },
+            { "month": 7, "days": 30, "startGregorian": "2027-09-15", "endGregorian": "2027-10-14" },
+            { "month": 8, "days": 30, "startGregorian": "2027-10-15", "endGregorian": "2027-11-13" },
+            { "month": 9, "days": 30, "startGregorian": "2027-11-14", "endGregorian": "2027-12-13" },
+            { "month": 10, "days": 30, "startGregorian": "2027-12-14", "endGregorian": "2028-01-12" },
+            { "month": 11, "days": 30, "startGregorian": "2028-01-13", "endGregorian": "2028-02-11" },
+            { "month": 12, "days": 31, "startGregorian": "2028-02-12", "endGregorian": "2028-03-13" }
+          ]
+        }
+      }
+    }
+  }
+}
