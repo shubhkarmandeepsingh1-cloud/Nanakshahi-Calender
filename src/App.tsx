@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react';
 import { ArrowLeftRight, CalendarDays, Search, Settings, Sparkles, Sun, Moon } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
 import type {
@@ -326,6 +327,7 @@ export default function App() {
         onUpdateReminder={handleUpdateEventReminder}
         onClose={() => setSelectedEvent(null)}
       />
+      <Analytics />
     </div>
   );
 }
